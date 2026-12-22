@@ -12,7 +12,7 @@
     ],
     "start_date": "2026-10-12",
     "end_date": "2026-12-16",
-    "thumbnail": "icon.png",
+    "thumbnail": "Icon.png",
     "link": "school_projects/iim/sewers_shooter/",
     "sections": [
         {
@@ -173,14 +173,14 @@
                         {
                         "media": {
                             "type": "image",
-                            "src": "effects_banks.png",
+                            "src": "Effects_Banks.png",
                             "label": "media.effects_banks.label"
                         }
                         },
                         {
                         "media": {
                             "type": "image",
-                            "src": "effects_events.png",
+                            "src": "Effects_Events.png",
                             "label": "media.effects_events.label"
                         }
                         }
