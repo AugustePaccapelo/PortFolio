@@ -1,0 +1,118 @@
+{
+    "title": "Sewers Shooter",
+    "job": "Tool & Gameplay Programmer",
+    "categories": [
+        "unreal",
+        "cpp",
+        "group",
+        "school",
+        "iim",
+        "couch",
+        "pc"
+    ],
+    "start_date": "2026-10-12",
+    "end_date": "2026-12-16",
+    "thumbnail": "icon.png",
+    "link": "school_projects/iim/sewers_shooter/",
+    "sections": [
+        {
+            "type": "text",
+            "heading": "context.heading",
+            "paragraphs": [
+                "context.paragraph_1"
+            ]
+        },
+        {
+            "type": "text",
+            "heading": "pitch.heading",
+            "paragraphs": [
+                "pitch.paragraph_1"
+            ]
+        },
+        {
+            "type": "media",
+            "heading": "walkthrough.heading",
+            "media": {
+                "type": "embed",
+                "src": "https://www.youtube.com/embed/KRORlcQkOu0",
+                "label": "walkthrough.iframe_title"
+            }
+        },
+        {
+            "type": "group",
+            "heading": "my_work.heading",
+            "sections": [
+                {
+                    "type": "text",
+                    "heading": "section_tool.heading",
+                    "paragraphs": [
+                        "section_tool.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "level_generation.heading",
+                    "paragraphs": [
+                        "level_generation.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "optimisation.heading",
+                    "paragraphs": [
+                        "optimisation.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "player_movements.heading",
+                    "paragraphs": [
+                        "player_movements.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "player_forward_jump.heading",
+                    "paragraphs": [
+                        "player_forward_jump.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "player_side_jump.heading",
+                    "paragraphs": [
+                        "player_side_jump.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "player_interactions_jump.heading",
+                    "paragraphs": [
+                        "player_interactions_jump.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "player_interactions_speed.heading",
+                    "paragraphs": [
+                        "player_interactions_speed.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "effects.heading",
+                    "paragraphs": [
+                        "effects.paragraph_1"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "heading": "download.heading",
+                    "paragraphs": [
+                        "download.paragraph_1"
+                    ]
+                }
+            ]
+        }
+    ]
+}

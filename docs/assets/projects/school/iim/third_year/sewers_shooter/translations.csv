@@ -1,0 +1,69 @@
+"key","fr","en"
+"context.heading","Contexte",""
+"context.paragraph_1","<strong>Sewer Shooter</strong> est un <strong>couch game</strong> uniquement local, développé en <strong>C++</strong> avec <strong>Unreal Engine 5.8.4</strong>.
+
+Nous formons une équipe de 11 personnes :
+- <strong>3 game programmers</strong>
+- <strong>3 game artists</strong>
+- <strong>3 game designers</strong>
+- <strong>1 game producer</strong>
+- <strong>1 sound designer</strong> de chez <strong>Slope</strong>
+
+Nous disposons de <strong>7 semaines</strong> de développement au total, en alternant entre des semaines de cours et des semaines de production.",""
+"pitch.heading","Pitch",""
+"pitch.paragraph_1","Le but du jeu est d'avoir le plus de <strong>points</strong> possible à la fin de la course.
+
+Vous pouvez gagner des points en tirant sur les <strong>cristaux</strong> présents dans l'environnement. Vous pouvez aussi tirer sur les autres joueurs pour les pénaliser, ou les percuter afin de leur <strong>voler des points</strong>.
+
+Mais attention à ne pas tomber dans l'eau et à rester sur les <strong>rails</strong>.",""
+"walkthrough.heading","Walkthrough","Walkthrough"
+"walkthrough.iframe_title","Vidéo de présentation de Sewer Shooter",""
+"my_work.heading","Mon travail",""
+"section_tool.heading","Outil de création de sections",""
+"section_tool.paragraph_1","Le niveau est composé de <strong>sections de rails</strong> assemblées aléatoirement. J'ai créé un <strong>outil</strong> qui permet aux game designers de créer et de modifier ces sections facilement.
+
+En cliquant simplement sur des points, ils peuvent choisir leurs connexions, puis générer les <strong>splines</strong> et les <strong>meshes</strong> en fonction des choix effectués.
+
+Les informations sont sauvegardées dans une <strong>Data Asset</strong> afin d'éviter d'avoir un <strong>Blueprint</strong> par section.",""
+"level_generation.heading","Génération du niveau",""
+"level_generation.paragraph_1","Le niveau est généré aléatoirement à l'aide d'un <strong>système de phases</strong>.
+
+Nous choisissons le <strong>nombre de phases</strong> et, pour chacune d'elles, les <strong>sections</strong> pouvant apparaître, leur <strong>nombre</strong> et les <strong>tunnels</strong> pouvant être utilisés.
+
+Chaque <strong>section et tunnel</strong> possède une <strong>probabilité</strong> d'apparition. Lorsque c'est possible, le système essaie de connecter deux sections qui <strong>commencent et se terminent de la même manière</strong>.",""
+"optimisation.heading","Optimisation",""
+"optimisation.paragraph_1","Pour <strong>accélérer la génération</strong> du niveau et limiter le nombre de <strong>meshes</strong> présents, nous n'utilisons qu'un <strong>nombre limité de sections</strong>.
+
+Grâce au système de <strong>Data Assets</strong>, chaque section utilise le <strong>même acteur</strong>. Nous pouvons donc simplement <strong>mettre à jour</strong> ses rails et le déplacer devant le joueur, plutôt que de le supprimer et de créer un nouvel acteur.",""
+"player_movements.heading","Déplacement des joueurs",""
+"player_movements.paragraph_1","J'ai également travaillé sur le <strong>gameplay</strong> : les joueurs suivent exactement les <strong>splines</strong> des rails et leur mouvement est <strong>légèrement physique</strong>, avec des accélérations et des frictions, afin de rendre les réactions lors des <strong>collisions</strong> plus naturelles.",""
+"player_forward_jump.heading","Le saut vers l'avant",""
+"player_forward_jump.paragraph_1","J'ai créé les deux types de saut. Le <strong>saut vers l'avant</strong> permet de passer au-dessus des mines et des trous.
+
+La hauteur du saut est contrôlée par une <strong>Float Curve</strong>, et les joueurs conservent la vitesse de la phase actuelle.",""
+"player_side_jump.heading","Le saut sur le côté",""
+"player_side_jump.paragraph_1","Le <strong>saut sur le côté</strong> permet de changer de rail. S'il n'y a pas de rail adjacent, le joueur meurt.",""
+"player_interactions_jump.heading","Interactions entre joueurs : sauts",""
+"player_interactions_jump.paragraph_1","Lorsqu'un joueur saute sur <strong>un autre joueur</strong>, il le force également à sauter dans la <strong>direction opposée</strong>.",""
+"player_interactions_speed.heading","Interactions entre joueurs : vitesse",""
+"player_interactions_speed.paragraph_1","Lorsque deux joueurs se <strong>percutent</strong> avec des vitesses opposées, ils sont <strong>repoussés</strong>. Le joueur responsable de la collision <strong>vole</strong> alors des <strong>points</strong> à l'autre joueur.",""
+"effects.heading","Intégration des effets",""
+"effects.paragraph_1","Le jeu comporte de nombreux <strong>effets</strong> qui ne se jouent <strong>qu'une seule fois</strong>, par exemple lorsqu'un cristal est détruit.
+
+Nous avons mis en place un <strong>système centralisé</strong> composé de :
+- <strong>banques</strong> contenant tous les <strong>Niagara</strong>, les <strong>sons</strong> et les effets <strong>haptiques</strong> disponibles ;
+- <strong>données</strong> permettant de choisir une <strong>liste d'effets</strong> pour chaque <strong>événement</strong> possible du jeu.
+
+Ce système nous permet de <strong>réutiliser</strong> les effets dans plusieurs situations. Si nous devons les modifier, il suffit de changer un <strong>seul fichier</strong> pour mettre à jour toutes leurs utilisations.",""
+"junctions.heading","Les jonctions",""
+"junctions.paragraph_1","Initialement, le jeu devait inclure un système de <strong>sous-tunnels en écran partagé</strong>. À certains moments du niveau, les joueurs pouvaient rencontrer une jonction et emprunter plusieurs chemins. Cette fonctionnalité n'a malheureusement pas été conservée.
+
+Comme le nombre de jonctions possibles est limité, nous créons un <strong>Blueprint</strong> par jonction. Nous lui attribuons une section de base, puis choisissons quel rail mène où.
+
+Pour chaque rail sortant, nous pouvons modifier librement sa <strong>spline</strong> afin de l'adapter au décor.",""
+"junction_generation.heading","Génération avec les jonctions",""
+"junction_generation.paragraph_1","Pour finir, j'ai réalisé la <strong>génération du niveau</strong> en prenant en compte les jonctions.
+
+L'aléatoire n'avait pas encore été implémenté lorsque la fonctionnalité a été annulée, mais la génération avec des emplacements forcés fonctionnait bien et les joueurs pouvaient emprunter ces chemins sans problème. Il manquait cependant encore les mouvements de caméra.",""
+"download.heading","Lien pour le télécharger","Download"
+"download.paragraph_1","Vous pouvez télécharger une build via mon <github>github</github>.","You can download a build from my <github>github</github>."

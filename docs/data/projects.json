@@ -46,5 +46,9 @@
     {
         "id": "social_complex",
         "assets_path": "assets/projects/game_jams/social_complex/"
+    },
+    {
+        "id": "sewers_shooter",
+        "assets_path": "assets/projects/school/iim/third_year/sewers_shooter/"
     }
 ]

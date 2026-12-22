@@ -21,5 +21,7 @@
     "pc": "PC",
     "mobile": "Mobile",
     "console": "Console",
-    "vr": "VR"
+    "vr": "VR",
+    "wip": "WIP",
+    "couch": "Couch Game"
 }
