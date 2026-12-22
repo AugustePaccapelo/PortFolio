@@ -1,5 +1,5 @@
 "key","fr","en"
-"context.heading","Contexte",""
+"context.heading","Contexte","Context"
 "context.paragraph_1","<strong>Sewer Shooter</strong> est un <strong>couch game</strong> uniquement local, développé en <strong>C++</strong> avec <strong>Unreal Engine 5.8.4</strong>.
 
 Nous formons une équipe de 11 personnes :
@@ -9,61 +9,98 @@ Nous formons une équipe de 11 personnes :
 - <strong>1 game producer</strong>
 - <strong>1 sound designer</strong> de chez <strong>Slope</strong>
 
-Nous disposons de <strong>7 semaines</strong> de développement au total, en alternant entre des semaines de cours et des semaines de production.",""
-"pitch.heading","Pitch",""
+Nous disposons de <strong>7 semaines</strong> de développement au total, en alternant entre des semaines de cours et des semaines de production.","<strong>Sewer Shooter</strong> is a local-only <strong>couch game</strong> developed in <strong>C++</strong> with <strong>Unreal Engine 5.8.4</strong>.
+
+We are a team of 11 people:
+- <strong>3 game programmers</strong>
+- <strong>3 game artists</strong>
+- <strong>3 game designers</strong>
+- <strong>1 game producer</strong>
+- <strong>1 sound designer</strong> from <strong>Slope</strong>
+
+We have <strong>7 weeks</strong> of development in total, alternating between weeks of classes and weeks of production."
+"pitch.heading","Pitch","Pitch"
 "pitch.paragraph_1","Le but du jeu est d'avoir le plus de <strong>points</strong> possible à la fin de la course.
 
 Vous pouvez gagner des points en tirant sur les <strong>cristaux</strong> présents dans l'environnement. Vous pouvez aussi tirer sur les autres joueurs pour les pénaliser, ou les percuter afin de leur <strong>voler des points</strong>.
 
-Mais attention à ne pas tomber dans l'eau et à rester sur les <strong>rails</strong>.",""
+Mais attention à ne pas tomber dans l'eau et à rester sur les <strong>rails</strong>.","The goal is to have as many <strong>points</strong> as possible by the end of the race.
+
+You can earn points by shooting the <strong>crystals</strong> in the environment. You can also shoot the other players to penalize them, or collide with them to <strong>steal their points</strong>.
+
+Be careful not to fall into the water and make sure to stay on the <strong>rails</strong>."
 "walkthrough.heading","Walkthrough","Walkthrough"
-"walkthrough.iframe_title","Vidéo de présentation de Sewer Shooter",""
-"my_work.heading","Mon travail",""
-"section_tool.heading","Outil de création de sections",""
+"walkthrough.iframe_title","Vidéo de présentation de Sewer Shooter","Sewer Shooter walkthrough"
+"my_work.heading","Mon travail","My work"
+"section_tool.heading","Outil de création de sections","Section creation tool"
 "section_tool.paragraph_1","Le niveau est composé de <strong>sections de rails</strong> assemblées aléatoirement. J'ai créé un <strong>outil</strong> qui permet aux game designers de créer et de modifier ces sections facilement.
 
 En cliquant simplement sur des points, ils peuvent choisir leurs connexions, puis générer les <strong>splines</strong> et les <strong>meshes</strong> en fonction des choix effectués.
 
-Les informations sont sauvegardées dans une <strong>Data Asset</strong> afin d'éviter d'avoir un <strong>Blueprint</strong> par section.",""
-"level_generation.heading","Génération du niveau",""
+Les informations sont sauvegardées dans une <strong>Data Asset</strong> afin d'éviter d'avoir un <strong>Blueprint</strong> par section.","The level is made up of <strong>rail sections</strong> assembled randomly. I created a <strong>tool</strong> that allows the game designers to create and modify these sections easily.
+
+By simply clicking on points, they can choose the connections, then generate the <strong>splines</strong> and <strong>meshes</strong> based on their choices.
+
+The information is saved in a <strong>Data Asset</strong> to avoid having one <strong>Blueprint</strong> per section."
+"level_generation.heading","Génération du niveau","Level generation"
 "level_generation.paragraph_1","Le niveau est généré aléatoirement à l'aide d'un <strong>système de phases</strong>.
 
 Nous choisissons le <strong>nombre de phases</strong> et, pour chacune d'elles, les <strong>sections</strong> pouvant apparaître, leur <strong>nombre</strong> et les <strong>tunnels</strong> pouvant être utilisés.
 
-Chaque <strong>section et tunnel</strong> possède une <strong>probabilité</strong> d'apparition. Lorsque c'est possible, le système essaie de connecter deux sections qui <strong>commencent et se terminent de la même manière</strong>.",""
-"optimisation.heading","Optimisation",""
+Chaque <strong>section et tunnel</strong> possède une <strong>probabilité</strong> d'apparition. Lorsque c'est possible, le système essaie de connecter deux sections qui <strong>commencent et se terminent de la même manière</strong>.","The level is generated randomly using a <strong>phase-based system</strong>.
+
+We choose the <strong>number of phases</strong> and, for each one, the <strong>sections</strong> that can appear, their <strong>number</strong>, and the <strong>tunnels</strong> that can be used.
+
+Each <strong>section and tunnel</strong> has a <strong>spawn probability</strong>. Whenever possible, the system tries to connect two sections that <strong>start and end in the same way</strong>."
+"optimisation.heading","Optimisation","Optimization"
 "optimisation.paragraph_1","Pour <strong>accélérer la génération</strong> du niveau et limiter le nombre de <strong>meshes</strong> présents, nous n'utilisons qu'un <strong>nombre limité de sections</strong>.
 
-Grâce au système de <strong>Data Assets</strong>, chaque section utilise le <strong>même acteur</strong>. Nous pouvons donc simplement <strong>mettre à jour</strong> ses rails et le déplacer devant le joueur, plutôt que de le supprimer et de créer un nouvel acteur.",""
-"player_movements.heading","Déplacement des joueurs",""
-"player_movements.paragraph_1","J'ai également travaillé sur le <strong>gameplay</strong> : les joueurs suivent exactement les <strong>splines</strong> des rails et leur mouvement est <strong>légèrement physique</strong>, avec des accélérations et des frictions, afin de rendre les réactions lors des <strong>collisions</strong> plus naturelles.",""
-"player_forward_jump.heading","Le saut vers l'avant",""
+Grâce au système de <strong>Data Assets</strong>, chaque section utilise le <strong>même acteur</strong>. Nous pouvons donc simplement <strong>mettre à jour</strong> ses rails et le déplacer devant le joueur, plutôt que de le supprimer et de créer un nouvel acteur.","To <strong>speed up level generation</strong> and limit the number of <strong>meshes</strong> in the level, we only use a <strong>limited number of sections</strong>.
+
+Thanks to the <strong>Data Asset</strong> system, every section uses the <strong>same actor</strong>. We can therefore simply <strong>update</strong> its rails and move it in front of the player instead of deleting it and creating a new actor."
+"player_movements.heading","Déplacement des joueurs","Player movement"
+"player_movements.paragraph_1","J'ai également travaillé sur le <strong>gameplay</strong> : les joueurs suivent exactement les <strong>splines</strong> des rails et leur mouvement est <strong>légèrement physique</strong>, avec des accélérations et des frictions, afin de rendre les réactions lors des <strong>collisions</strong> plus naturelles.","I also worked on the <strong>gameplay</strong>: players follow the rail <strong>splines</strong> exactly, and their movement is <strong>slightly physics-based</strong>, with acceleration and friction to make their reactions during <strong>collisions</strong> feel more natural."
+"player_forward_jump.heading","Le saut vers l'avant","Forward jump"
 "player_forward_jump.paragraph_1","J'ai créé les deux types de saut. Le <strong>saut vers l'avant</strong> permet de passer au-dessus des mines et des trous.
 
-La hauteur du saut est contrôlée par une <strong>Float Curve</strong>, et les joueurs conservent la vitesse de la phase actuelle.",""
-"player_side_jump.heading","Le saut sur le côté",""
-"player_side_jump.paragraph_1","Le <strong>saut sur le côté</strong> permet de changer de rail. S'il n'y a pas de rail adjacent, le joueur meurt.",""
-"player_interactions_jump.heading","Interactions entre joueurs : sauts",""
-"player_interactions_jump.paragraph_1","Lorsqu'un joueur saute sur <strong>un autre joueur</strong>, il le force également à sauter dans la <strong>direction opposée</strong>.",""
-"player_interactions_speed.heading","Interactions entre joueurs : vitesse",""
-"player_interactions_speed.paragraph_1","Lorsque deux joueurs se <strong>percutent</strong> avec des vitesses opposées, ils sont <strong>repoussés</strong>. Le joueur responsable de la collision <strong>vole</strong> alors des <strong>points</strong> à l'autre joueur.",""
-"effects.heading","Intégration des effets",""
+La hauteur du saut est contrôlée par une <strong>Float Curve</strong>, et les joueurs conservent la vitesse de la phase actuelle.","I created both types of jumps. The <strong>forward jump</strong> allows players to jump over mines and holes.
+
+The jump height is controlled by a <strong>Float Curve</strong>, and players keep the speed of the current phase."
+"player_side_jump.heading","Le saut sur le côté","Side jump"
+"player_side_jump.paragraph_1","Le <strong>saut sur le côté</strong> permet de changer de rail. S'il n'y a pas de rail adjacent, le joueur meurt.","The <strong>side jump</strong> allows players to change rails. If there is no adjacent rail, the player dies."
+"player_interactions_jump.heading","Interactions entre joueurs : sauts","Player interactions: jumps"
+"player_interactions_jump.paragraph_1","Lorsqu'un joueur saute sur <strong>un autre joueur</strong>, il le force également à sauter dans la <strong>direction opposée</strong>.","When a player jumps on <strong>another player</strong>, they also force them to jump in the <strong>opposite direction</strong>."
+"player_interactions_speed.heading","Interactions entre joueurs : vitesse","Player interactions: speed"
+"player_interactions_speed.paragraph_1","Lorsque deux joueurs se <strong>percutent</strong> avec des vitesses opposées, ils sont <strong>repoussés</strong>. Le joueur responsable de la collision <strong>vole</strong> alors des <strong>points</strong> à l'autre joueur.","When two players <strong>collide</strong> at opposing speeds, they are <strong>pushed apart</strong>. The player responsible for the collision then <strong>steals</strong> <strong>points</strong> from the other player."
+"effects.heading","Intégration des effets","Effect integration"
 "effects.paragraph_1","Le jeu comporte de nombreux <strong>effets</strong> qui ne se jouent <strong>qu'une seule fois</strong>, par exemple lorsqu'un cristal est détruit.
 
 Nous avons mis en place un <strong>système centralisé</strong> composé de :
 - <strong>banques</strong> contenant tous les <strong>Niagara</strong>, les <strong>sons</strong> et les effets <strong>haptiques</strong> disponibles ;
 - <strong>données</strong> permettant de choisir une <strong>liste d'effets</strong> pour chaque <strong>événement</strong> possible du jeu.
 
-Ce système nous permet de <strong>réutiliser</strong> les effets dans plusieurs situations. Si nous devons les modifier, il suffit de changer un <strong>seul fichier</strong> pour mettre à jour toutes leurs utilisations.",""
-"junctions.heading","Les jonctions",""
+Ce système nous permet de <strong>réutiliser</strong> les effets dans plusieurs situations. Si nous devons les modifier, il suffit de changer un <strong>seul fichier</strong> pour mettre à jour toutes leurs utilisations.","The game contains many <strong>effects</strong> that play <strong>only once</strong>, for example when a crystal is destroyed.
+
+We set up a <strong>centralized system</strong> made up of:
+- <strong>banks</strong> containing all available <strong>Niagara</strong> effects, <strong>sounds</strong>, and <strong>haptic</strong> effects;
+- <strong>data</strong> used to choose a <strong>list of effects</strong> for each possible <strong>event</strong> in the game.
+
+This system allows us to <strong>reuse</strong> effects in several situations. If we need to modify them, we only have to change a <strong>single file</strong> to update every use."
+"junctions.heading","Les jonctions","Junctions"
 "junctions.paragraph_1","Initialement, le jeu devait inclure un système de <strong>sous-tunnels en écran partagé</strong>. À certains moments du niveau, les joueurs pouvaient rencontrer une jonction et emprunter plusieurs chemins. Cette fonctionnalité n'a malheureusement pas été conservée.
 
 Comme le nombre de jonctions possibles est limité, nous créons un <strong>Blueprint</strong> par jonction. Nous lui attribuons une section de base, puis choisissons quel rail mène où.
 
-Pour chaque rail sortant, nous pouvons modifier librement sa <strong>spline</strong> afin de l'adapter au décor.",""
-"junction_generation.heading","Génération avec les jonctions",""
+Pour chaque rail sortant, nous pouvons modifier librement sa <strong>spline</strong> afin de l'adapter au décor.","The game was initially supposed to include a system of <strong>split-screen sub-tunnels</strong>. At certain points in the level, players could reach a junction and take different paths. Unfortunately, this feature was not kept.
+
+Because there are a limited number of possible junctions, we create one <strong>Blueprint</strong> per junction. We assign it a base section, then choose which rail leads where.
+
+For each outgoing rail, we can freely edit its <strong>spline</strong> to fit the environment."
+"junction_generation.heading","Génération avec les jonctions","Generation with junctions"
 "junction_generation.paragraph_1","Pour finir, j'ai réalisé la <strong>génération du niveau</strong> en prenant en compte les jonctions.
 
-L'aléatoire n'avait pas encore été implémenté lorsque la fonctionnalité a été annulée, mais la génération avec des emplacements forcés fonctionnait bien et les joueurs pouvaient emprunter ces chemins sans problème. Il manquait cependant encore les mouvements de caméra.",""
+L'aléatoire n'avait pas encore été implémenté lorsque la fonctionnalité a été annulée, mais la génération avec des emplacements forcés fonctionnait bien et les joueurs pouvaient emprunter ces chemins sans problème. Il manquait cependant encore les mouvements de caméra.","Finally, I created the <strong>level generation</strong> system taking junctions into account.
+
+Random generation had not yet been implemented when the feature was cancelled, but generation with forced positions worked well and players could use these paths without any problems. The camera movements were still missing, however."
 "download.heading","Lien pour le télécharger","Download"
 "download.paragraph_1","Vous pouvez télécharger une build via mon <github>github</github>.","You can download a build from my <github>github</github>."
