@@ -33,6 +33,7 @@ Be careful not to fall into the water and make sure to stay on the <strong>rails
 "walkthrough.iframe_title","Vidéo de présentation de Sewer Shooter","Sewer Shooter walkthrough"
 "my_work.heading","Mon travail","My work"
 "section_tool.heading","Outil de création de sections","Section creation tool"
+"media.section_tool.label","Vidéo demo du tool","Video demo of the tool"
 "section_tool.paragraph_1","Le niveau est composé de <strong>sections de rails</strong> assemblées aléatoirement. J'ai créé un <strong>outil</strong> qui permet aux game designers de créer et de modifier ces sections facilement.
 
 En cliquant simplement sur des points, ils peuvent choisir leurs connexions, puis générer les <strong>splines</strong> et les <strong>meshes</strong> en fonction des choix effectués.
@@ -43,6 +44,7 @@ By simply clicking on points, they can choose the connections, then generate the
 
 The information is saved in a <strong>Data Asset</strong> to avoid having one <strong>Blueprint</strong> per section."
 "level_generation.heading","Génération du niveau","Level generation"
+"media.level_generation.label","Data asset des phases","Data asset of the phases"
 "level_generation.paragraph_1","Le niveau est généré aléatoirement à l'aide d'un <strong>système de phases</strong>.
 
 Nous choisissons le <strong>nombre de phases</strong> et, pour chacune d'elles, les <strong>sections</strong> pouvant apparaître, leur <strong>nombre</strong> et les <strong>tunnels</strong> pouvant être utilisés.
@@ -53,26 +55,34 @@ We choose the <strong>number of phases</strong> and, for each one, the <strong>s
 
 Each <strong>section and tunnel</strong> has a <strong>spawn probability</strong>. Whenever possible, the system tries to connect two sections that <strong>start and end in the same way</strong>."
 "optimisation.heading","Optimisation","Optimization"
+"media.optimisation.label","Generation continue du niveau","Generation of the level"
 "optimisation.paragraph_1","Pour <strong>accélérer la génération</strong> du niveau et limiter le nombre de <strong>meshes</strong> présents, nous n'utilisons qu'un <strong>nombre limité de sections</strong>.
 
 Grâce au système de <strong>Data Assets</strong>, chaque section utilise le <strong>même acteur</strong>. Nous pouvons donc simplement <strong>mettre à jour</strong> ses rails et le déplacer devant le joueur, plutôt que de le supprimer et de créer un nouvel acteur.","To <strong>speed up level generation</strong> and limit the number of <strong>meshes</strong> in the level, we only use a <strong>limited number of sections</strong>.
 
 Thanks to the <strong>Data Asset</strong> system, every section uses the <strong>same actor</strong>. We can therefore simply <strong>update</strong> its rails and move it in front of the player instead of deleting it and creating a new actor."
 "player_movements.heading","Déplacement des joueurs","Player movement"
+"media.player_movements.label","Movements du joeur","Movements of the player"
 "player_movements.paragraph_1","J'ai également travaillé sur le <strong>gameplay</strong> : les joueurs suivent exactement les <strong>splines</strong> des rails et leur mouvement est <strong>légèrement physique</strong>, avec des accélérations et des frictions, afin de rendre les réactions lors des <strong>collisions</strong> plus naturelles.","I also worked on the <strong>gameplay</strong>: players follow the rail <strong>splines</strong> exactly, and their movement is <strong>slightly physics-based</strong>, with acceleration and friction to make their reactions during <strong>collisions</strong> feel more natural."
 "player_forward_jump.heading","Le saut vers l'avant","Forward jump"
+"media.player_forward_jump.label","Saut vers l'avant","Forward jump"
 "player_forward_jump.paragraph_1","J'ai créé les deux types de saut. Le <strong>saut vers l'avant</strong> permet de passer au-dessus des mines et des trous.
 
 La hauteur du saut est contrôlée par une <strong>Float Curve</strong>, et les joueurs conservent la vitesse de la phase actuelle.","I created both types of jumps. The <strong>forward jump</strong> allows players to jump over mines and holes.
 
 The jump height is controlled by a <strong>Float Curve</strong>, and players keep the speed of the current phase."
 "player_side_jump.heading","Le saut sur le côté","Side jump"
+"media.player_side_jump.label","Saut sur le coté","Side jump"
 "player_side_jump.paragraph_1","Le <strong>saut sur le côté</strong> permet de changer de rail. S'il n'y a pas de rail adjacent, le joueur meurt.","The <strong>side jump</strong> allows players to change rails. If there is no adjacent rail, the player dies."
 "player_interactions_jump.heading","Interactions entre joueurs : sauts","Player interactions: jumps"
+"media.player_interactions_jump.label","Intéraction saut","Side jump interaction"
 "player_interactions_jump.paragraph_1","Lorsqu'un joueur saute sur <strong>un autre joueur</strong>, il le force également à sauter dans la <strong>direction opposée</strong>.","When a player jumps on <strong>another player</strong>, they also force them to jump in the <strong>opposite direction</strong>."
 "player_interactions_speed.heading","Interactions entre joueurs : vitesse","Player interactions: speed"
+"media.player_interactions_speed.label","Interaction avec vitesse","Interaction with speed"
 "player_interactions_speed.paragraph_1","Lorsque deux joueurs se <strong>percutent</strong> avec des vitesses opposées, ils sont <strong>repoussés</strong>. Le joueur responsable de la collision <strong>vole</strong> alors des <strong>points</strong> à l'autre joueur.","When two players <strong>collide</strong> at opposing speeds, they are <strong>pushed apart</strong>. The player responsible for the collision then <strong>steals</strong> <strong>points</strong> from the other player."
 "effects.heading","Intégration des effets","Effect integration"
+"media.effects_banks.label","Effects banks","Effects banks"
+"media.effects_events.label","Effects events","Effects events"
 "effects.paragraph_1","Le jeu comporte de nombreux <strong>effets</strong> qui ne se jouent <strong>qu'une seule fois</strong>, par exemple lorsqu'un cristal est détruit.
 
 Nous avons mis en place un <strong>système centralisé</strong> composé de :

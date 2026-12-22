@@ -43,71 +43,153 @@
             "heading": "my_work.heading",
             "sections": [
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "section_tool.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "section_tool.paragraph_1"
-                    ]
+                    ],
+                    "media": {
+                        "type": "video",
+                        "src": "ToolDemo.mp4",
+                        "label": "media.section_tool.label",
+                        "playback": {
+                            "controls": true,
+                            "autoplay": true,
+                            "loop": true,
+                            "muted": true,
+                            "plays_inline": true
+                        },
+                        "mime_type": "video/mp4"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "level_generation.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "level_generation.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PhasesData.png",
+                        "label": "media.level_generation.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "optimisation.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "optimisation.paragraph_1"
-                    ]
+                    ],
+                    "media": {
+                        "type": "video",
+                        "src": "LevelGenerating.mp4",
+                        "label": "media.optimisation.label",
+                        "playback": {
+                            "controls": true,
+                            "autoplay": true,
+                            "loop": true,
+                            "muted": true,
+                            "plays_inline": true
+                        },
+                        "mime_type": "video/mp4"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "player_movements.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "player_movements.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PlayerMove.gif",
+                        "label": "media.player_movements.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "player_forward_jump.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "player_forward_jump.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PlayerForwardJump.gif",
+                        "label": "media.player_forward_jump.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "player_side_jump.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "player_side_jump.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PlayerSideJump.gif",
+                        "label": "media.player_side_jump.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "player_interactions_jump.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "player_interactions_jump.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PlayerSideJumpInteraction.gif",
+                        "label": "media.player_interactions_jump.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "preview",
                     "heading": "player_interactions_speed.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "player_interactions_speed.paragraph_1"
-                    ]
+                    ],
+                    "media" : {
+                        "type": "image",
+                        "src": "PlayerInteraction.gif",
+                        "label": "media.player_interactions_speed.label"
+                    }
                 },
                 {
-                    "type": "text",
+                    "type": "gallery",
                     "heading": "effects.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "effects.paragraph_1"
+                    ],
+                    "items": [
+                        {
+                        "media": {
+                            "type": "image",
+                            "src": "effects_banks.png",
+                            "label": "media.effects_banks.label"
+                        }
+                        },
+                        {
+                        "media": {
+                            "type": "image",
+                            "src": "effects_events.png",
+                            "label": "media.effects_events.label"
+                        }
+                        }
                     ]
                 },
                 {
                     "type": "text",
                     "heading": "download.heading",
+                    "heading_level": 3,
                     "paragraphs": [
                         "download.paragraph_1"
                     ]
